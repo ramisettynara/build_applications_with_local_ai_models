@@ -7,7 +7,13 @@ authors = [
     { name = "ramisettynara", email = "ramisetty514@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "av<19",
+    "faster-whisper>=1.2.1",
+    "onnxruntime<1.20",
+    "scipy>=1.18.1",
+    "sounddevice>=0.5.6",
+]
 
 [project.scripts]
 my-ai-chatbot = "my_ai_chatbot:main"
